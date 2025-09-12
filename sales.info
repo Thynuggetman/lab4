@@ -1,0 +1,5 @@
+#!/bin/bash
+clear
+ls /etc | grep date >/home/student/sales_data
+echo "----- File Created -----"
+

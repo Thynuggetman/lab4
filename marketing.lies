@@ -1,0 +1,10 @@
+#!/bin/bash
+clear
+mkdir /home/student/Documentation
+man chmod > "/home/student/Documentation/man chmod"
+man adduser > "/home/student/Documentation/man adduser"
+cat "/home/student/Documentation/man chmod" "/home/student/Documentation/man adduser" > /home/student/Documentation/NewUser.guide
+rm "/home/student/Documentation/man chmod"
+rm "/home/student/Documentation/man adduser"
+echo "-----Documentation Complete -----"
+

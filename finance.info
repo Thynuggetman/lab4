@@ -1,0 +1,13 @@
+#!/bin/bash
+clear
+read -p "Enter a number to see its times table " number
+
+echo "Multiplication table for $number"
+
+for i in {1..12}; do
+	result=$((number * i))
+	echo "$number x $i = $result"
+done
+
+
+
